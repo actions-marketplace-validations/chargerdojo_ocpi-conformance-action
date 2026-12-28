@@ -213,7 +213,7 @@ function readInputs(env) {
   if (!API_KEY_PATTERN.test(apiKey)) {
     return {
       problem:
-        'The API key holds a character a cdojo_ key never has. Copy it again from Settings, Credentials.',
+        'The API key holds a character a cdojo_ key never has. Copy it again from Settings, API keys.',
     };
   }
   if (connectionId === '') {
@@ -385,7 +385,7 @@ function readEnvelope(text) {
     return { problem: 'The API answered something that is not JSON.' };
   }
   if (body === null || typeof body !== 'object' || Array.isArray(body)) {
-    return { problem: 'The API answered something that is not a run.' };
+    return { problem: 'The API response is not a run.' };
   }
   if (body.success !== true) {
     return { problem: 'The API refused the call. Treat this as no answer.' };

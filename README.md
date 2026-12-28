@@ -52,8 +52,8 @@ You need three things:
 
 1. **A ChargerDojo plan with API keys.** Keys come with the Integrate plan and every plan above it.
    The free sandbox cannot create them. See [Plans and pricing](https://docs.chargerdojo.com/guide/plans).
-2. **An API key in a repository or organisation secret.** Create one on the **Credentials** tab of
-   [Settings](https://chargerdojo.com/settings?tab=credentials). In GitHub, open the repository's
+2. **An API key in a repository or organisation secret.** Create one in
+   [API keys in Settings](https://chargerdojo.com/app/settings?tab=api-keys). In GitHub, open the repository's
    **Settings**, then **Secrets and variables**, then **Actions**, and save it as
    `CHARGERDOJO_API_KEY`. See
    [Create an API key](https://docs.chargerdojo.com/guide/create-an-api-key).
